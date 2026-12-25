@@ -1,0 +1,22 @@
+# Local datasets and model artifacts
+data/
+open/
+*.csv
+*.csv.gz
+*.xlsx
+*.zip
+*.parquet
+*.pt
+*.pth
+*.safetensors
+*.pkl
+*.joblib
+models/
+outputs/
+submissions/
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+.env.*
+!.env.example
