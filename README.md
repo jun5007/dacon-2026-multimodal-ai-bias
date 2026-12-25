@@ -1,31 +1,44 @@
 # 2026 SKKU Multimodal AI Bias Challenge
 
-성균관대학교 멀티모달 AI Bias 챌린지 — 개인 데이터 과학 경진대회 프로젝트
+**성균관대학교 멀티모달 AI Bias 챌린지** · 개인 참가 · 코드 아카이브
 
-## Competition results / 공식 성적
+Multimodal question answering and bias analysis using local VLM inference, text models, retrieval and evidence-based candidate selection.
 
-| 항목 | 결과 |
+[DACON 대회](https://dacon.io/competitions/official/236722/overview/) · [공식 리더보드](https://dacon.io/competitions/official/236722/leaderboard) · [DACON 프로필 (리하르)](https://dacon.io/myprofile/538894/competition) · [포트폴리오](https://jun5007.github.io/ko/) · [GitHub 프로필](https://github.com/jun5007)
+
+## 30초 요약 / At a glance
+
+| 항목 | 내용 |
 |---|---|
-| 공식 순위 | 33 / 263 (상위 12.5%) |
-| 제출 이력 | 65회 |
-| 점수 | Public 최고 1.00000 / 최종 Private 0.85952 |
+| 공식 순위 | **33/263 (상위 12.5%)** |
+| Public | 2위 · 1.00000 |
+| 최종 점수 | 0.85952 |
+| 제출 기록 | 65회 |
+| 공개 범위 | 코드 아카이브 |
 
-- [DACON 대회 페이지](https://dacon.io/competitions/official/236722/overview/)
-- [DACON 공식 참가 프로필 (리하르)](https://dacon.io/myprofile/538894/competition)
-- 확인 기준: 2026-12-25. 순위는 공식 프로필 기준이며 제출 기록의 Public 점수와 최종 순위는 구분합니다.
+순위·제출 기록은 2026-12-25 공식 DACON 계정에서 확인했습니다. Public 점수와 최종 순위를 구분합니다.
 
-## Approach / 문제 및 실험
+## 문제와 접근 / Method
 
-멀티모달 질의응답·편향 분석. Qwen2.5-VL, 텍스트 LLM/FLAN-T5, 검색 기반 근거와 후보 보정 실험.
+멀티모달 질의응답에서 모델 추론·근거 검색·후보 선택을 비교했습니다.
 
-## Repository contents / 구성
+공식 `open.zip` → 이미지/질문 전처리 → Qwen2.5-VL 추론 및 텍스트·검색 기반 보조 실험 → 제출 후보와 검증
 
-- `notebooks/` — 모델 추론 노트북 2개
-- `scripts/` — 제출 생성 및 분석 스크립트 42개
-- `requirements.txt` — 제공된 의존성 목록
+## 코드 및 문서 / Repository guide
 
-## Reproducibility / 재현성
+- [VLM 추론 Notebook](notebooks/skku_multimodal_bias_qwen25vl_inference.ipynb)
+- [경로 재구성 Notebook](notebooks/PORTFOLIO_REFACTORED_VERSION_skku_local_paths.ipynb)
+- [실험·제출 스크립트](scripts/) — 42개
+- [환경 목록](requirements.txt)
 
-공식 데이터를 별도로 확보하고 노트북의 데이터 경로를 환경에 맞게 설정해야 합니다. 모든 실험을 재실행한 것은 아닙니다.
+## 실행 안내 / Setup
 
-대회 원본 데이터, 제출 결과 파일, 모델 가중치 및 비밀키는 저장소에 포함하지 않습니다. 코드 공유 및 이용은 대회 규정과 원저작자의 권리를 우선합니다. 별도 오픈소스 라이선스는 지정하지 않았습니다.
+`python -m pip install -r requirements.txt` 후 공식 ZIP을 `data/open.zip`에 준비하고 경로 재구성 Notebook에서 데이터·모델 경로를 확인합니다. 모델 가중치는 별도 확보가 필요합니다.
+
+## 검증과 한계 / Verification & limitations
+
+42개 Python 파일 구문 검사 통과; Notebook 2개에 저장 출력 없음. 최종 대회 점수의 독립 재현 및 모든 실험 재실행은 미검증.
+
+## 공개 원칙 / Data & licensing
+
+대회 원본 데이터, 제출 CSV·ZIP, 모델 가중치, 개인 경로 및 비밀키는 배포하지 않습니다. 대회 규정과 원저작자의 권리를 우선합니다. 별도 오픈소스 라이선스가 지정되지 않았으며, 공개 열람 가능 여부와 제3자의 이용 허가는 다릅니다.
