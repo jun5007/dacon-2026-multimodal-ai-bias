@@ -4,7 +4,7 @@
 
 Multimodal question answering and bias analysis using local VLM inference, text models, retrieval and evidence-based candidate selection.
 
-[DACON 대회](https://dacon.io/competitions/official/236722/overview/) · [공식 리더보드](https://dacon.io/competitions/official/236722/leaderboard) · [DACON 프로필 (리하르)](https://dacon.io/myprofile/538894/competition) · [포트폴리오](https://jun5007.github.io/ko/) · [GitHub 프로필](https://github.com/jun5007)
+[DACON 대회](https://dacon.io/competitions/official/236722/overview/) · [데이터](https://dacon.io/competitions/official/236722/data) · [평가 기준](https://dacon.io/competitions/official/236722/overview/evaluation) · [공식 리더보드](https://dacon.io/competitions/official/236722/leaderboard) · [DACON 프로필 (리하르)](https://dacon.io/myprofile/538894/competition) · [포트폴리오](https://jun5007.github.io/ko/) · [GitHub 프로필](https://github.com/jun5007)
 
 ## 30초 요약 / At a glance
 
@@ -14,6 +14,7 @@ Multimodal question answering and bias analysis using local VLM inference, text 
 | Public | 2위 · 1.00000 |
 | 최종 점수 | 0.85952 |
 | 제출 기록 | 65회 |
+| 평가 기준 | Balanced Accuracy. Public 약 60%, Private 약 40% ([공식 설명](https://dacon.io/competitions/official/236722/overview/evaluation)) |
 | 대회 기간 | 2026.06.01 ~ 2026.06.29 |
 | 공개 범위 | 코드 아카이브 |
 
