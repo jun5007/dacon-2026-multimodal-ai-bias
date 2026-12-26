@@ -1,6 +1,6 @@
 # 2026 SKKU Multimodal AI Bias Challenge
 
-**성균관대학교 멀티모달 AI Bias 챌린지** · 개인 참가 · 코드 아카이브
+**2026 성균관대학교 멀티모달 AI Bias 챌린지** · 개인 참가 · 코드 아카이브
 
 Multimodal question answering and bias analysis using local VLM inference, text models, retrieval and evidence-based candidate selection.
 
@@ -14,6 +14,7 @@ Multimodal question answering and bias analysis using local VLM inference, text 
 | Public | 2위 · 1.00000 |
 | 최종 점수 | 0.85952 |
 | 제출 기록 | 65회 |
+| 대회 기간 | 2026.06.01 ~ 2026.06.29 |
 | 공개 범위 | 코드 아카이브 |
 
 순위·제출 기록은 2026-12-25 공식 DACON 계정에서 확인했습니다. Public 점수와 최종 순위를 구분합니다.
