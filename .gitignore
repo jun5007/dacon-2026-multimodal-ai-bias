@@ -1,5 +1,6 @@
 # Local datasets and model artifacts
-data/
+data/*
+!data/README.md
 open/
 *.csv
 *.csv.gz
