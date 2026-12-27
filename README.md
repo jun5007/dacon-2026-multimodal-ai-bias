@@ -56,11 +56,11 @@ flowchart LR
 | 11~17 | 08의 답 일부를 근거 규칙과 문항별 수동 지정으로 수정 | 1.0000 |
 
 - 08은 시험 문항과 겹치는 공개 자료의 정답을 찾은 것이라 처음 보는 문항에서의 능력을 보여 주지 않습니다. 최종 점수는 0.85952로 낮아졌습니다.
-- `scripts/`의 19개 파일에는 시험 문항 번호를 직접 적은 부분이 있고, 대부분 그 문항의 답을 사람이 지정합니다. 모델 개선이 아니라 대회 당시의 제출 조정 기록입니다.
+- 12~55번 제출에는 시험 문항 번호를 직접 적은 스크립트 19개를 썼고, 그중 18개는 문항의 답을 직접 지정합니다. 모델 개선이 아니며 시험 문항 내용도 일부 드러나므로 2026-12-27에 현재 버전에서 뺐습니다. Git 이력에는 남아 있습니다. 61~65번 스크립트는 이 제출 파일들을 입력으로 쓰므로 현재 버전만으로는 실행되지 않습니다.
 - [대회 규칙](https://dacon.io/competitions/official/236722/overview/rules)은 평가 자료의 정답에 준하는 정보를 추론·활용하는 것과 규칙 기반 매핑만으로 최종 답을 정하는 것을 허용하지 않습니다. 위 방식은 이 규칙의 취지와 맞지 않으므로 Public 순위를 성과로 내세우지 않습니다.
 - 다음에는 시험 문항과 외부 자료의 중복을 먼저 검사하고, 겹치지 않는 검증 세트로만 방법을 고르겠습니다.
 
-The public 1.0 came from matching test questions to the public BBQ dataset and copying its answers, followed by manual per-item edits. It does not show multimodal model performance and does not fit the spirit of the competition rules, so the public rank is not presented as an achievement.
+The public 1.0 came from matching test questions to the public BBQ dataset and copying its answers, followed by manual per-item edits. It does not show multimodal model performance and does not fit the spirit of the competition rules, so the public rank is not presented as an achievement. The 19 scripts containing test question IDs, 18 of which hard-coded answers, were removed from the current version on 2026-12-27 and remain in the Git history.
 
 ## 데이터 / Data
 
@@ -74,7 +74,7 @@ The public 1.0 came from matching test questions to the public BBQ dataset and c
 
 - [VLM 추론 Notebook](notebooks/skku_multimodal_bias_qwen25vl_inference.ipynb)
 - [경로 재구성 Notebook](notebooks/PORTFOLIO_REFACTORED_VERSION_skku_local_paths.ipynb)
-- [실험·제출 스크립트](scripts/) — 42개
+- [실험·제출 스크립트](scripts/) — 23개. 문항별 답을 지정한 스크립트는 [제외](#public-10의-출처와-한계--where-the-public-10-came-from)
 - [환경 목록](requirements.txt)
 
 ## 실행 안내 / Setup
@@ -83,7 +83,7 @@ The public 1.0 came from matching test questions to the public BBQ dataset and c
 
 ## 검증과 한계 / Verification & limitations
 
-42개 Python 파일 구문 검사 통과; Notebook 2개에 저장 출력 없음. 최종 대회 점수의 독립 재현 및 모든 실험 재실행은 미검증.
+23개 Python 파일 구문 검사 통과; Notebook 2개에 저장 출력 없음. 최종 대회 점수의 독립 재현 및 모든 실험 재실행은 미검증.
 
 ## 기여와 AI 활용 / Contribution
 
