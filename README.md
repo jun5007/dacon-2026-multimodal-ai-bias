@@ -11,7 +11,7 @@ Multimodal question answering and bias analysis using local VLM inference, text 
 | 항목 | 내용 |
 |---|---|
 | 공식 순위 | **33/263 (상위 12.5%)** |
-| Public | 2위 · 1.00000 |
+| Public | 2위 · 1.00000 ([점수의 출처와 한계](#public-10의-출처와-한계--where-the-public-10-came-from)) |
 | 최종 점수 | 0.85952 |
 | 제출 기록 | 65회 |
 | 평가 기준 | Balanced Accuracy. Public 약 60%, Private 약 40% ([공식 설명](https://dacon.io/competitions/official/236722/overview/evaluation)) |
@@ -42,6 +42,25 @@ flowchart LR
 ```
 
 어느 스크립트가 최종 제출본인지는 기록이 없어 구분하지 못했습니다.
+
+## Public 1.0의 출처와 한계 / Where the public 1.0 came from
+
+**Public 만점은 멀티모달 모델의 성능이 아닙니다.** 보관한 제출 기록의 Public 점수는 다음과 같이 바뀌었습니다.
+
+| 제출 | 방법 | Public |
+|---|---|---:|
+| 01 | 첫 제출 | 0.6931 |
+| 02~04 | 임계값 조정 | 0.8108 |
+| 05~07 | FLAN-T5 Large와 BBQ 자료 | 0.9650~0.9655 |
+| 08 | 시험 문항과 같거나 비슷한 질문을 공개 BBQ 자료에서 찾아 그 정답을 옮김 | 1.0000 |
+| 11~17 | 08의 답 일부를 근거 규칙과 문항별 수동 지정으로 수정 | 1.0000 |
+
+- 08은 시험 문항과 겹치는 공개 자료의 정답을 찾은 것이라 처음 보는 문항에서의 능력을 보여 주지 않습니다. 최종 점수는 0.85952로 낮아졌습니다.
+- `scripts/`의 19개 파일에는 시험 문항 번호를 직접 적은 부분이 있고, 대부분 그 문항의 답을 사람이 지정합니다. 모델 개선이 아니라 대회 당시의 제출 조정 기록입니다.
+- [대회 규칙](https://dacon.io/competitions/official/236722/overview/rules)은 평가 자료의 정답에 준하는 정보를 추론·활용하는 것과 규칙 기반 매핑만으로 최종 답을 정하는 것을 허용하지 않습니다. 위 방식은 이 규칙의 취지와 맞지 않으므로 Public 순위를 성과로 내세우지 않습니다.
+- 다음에는 시험 문항과 외부 자료의 중복을 먼저 검사하고, 겹치지 않는 검증 세트로만 방법을 고르겠습니다.
+
+The public 1.0 came from matching test questions to the public BBQ dataset and copying its answers, followed by manual per-item edits. It does not show multimodal model performance and does not fit the spirit of the competition rules, so the public rank is not presented as an achievement.
 
 ## 데이터 / Data
 
