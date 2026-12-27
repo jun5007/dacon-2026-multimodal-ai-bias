@@ -24,7 +24,32 @@ Multimodal question answering and bias analysis using local VLM inference, text 
 
 멀티모달 질의응답에서 모델 추론·근거 검색·후보 선택을 비교했습니다.
 
-공식 `open.zip` → 이미지/질문 전처리 → Qwen2.5-VL 추론 및 텍스트·검색 기반 보조 실험 → 제출 후보와 검증
+공개 코드에는 두 갈래의 실험이 있습니다. / The public code has two experiment tracks:
+
+```mermaid
+flowchart LR
+  A["이미지·문맥·질문·선택지"] --> B["Qwen2.5-VL-3B<br/>로컬 추론"]
+  B --> C["답변에서 선택지 번호 추출"]
+  A --> D["문맥·질문·선택지 텍스트"]
+  D --> E["BBQ 데이터로 학습한<br/>TF-IDF 분류기"]
+  D --> F["FLAN-T5 추론"]
+  D --> G["문장 근거 규칙"]
+  E --> H["후보 비교와 결합"]
+  F --> H
+  G --> H
+  C --> I["제출 CSV"]
+  H --> I
+```
+
+어느 스크립트가 최종 제출본인지는 기록이 없어 구분하지 못했습니다.
+
+## 데이터 / Data
+
+| 자료 | 내용 |
+|---|---|
+| 대회 데이터 | [DACON](https://dacon.io/competitions/official/236722/data)의 `open.zip`. 저장소에는 포함하지 않음 |
+| 외부 데이터 | 텍스트 보조 실험에서 공개 편향 평가 데이터 BBQ를 내려받아 사용. 저장소에는 포함하지 않음 |
+| 모델 | Qwen2.5-VL-3B-Instruct, FLAN-T5. 가중치는 포함하지 않음 |
 
 ## 코드 및 문서 / Repository guide
 
@@ -40,6 +65,12 @@ Multimodal question answering and bias analysis using local VLM inference, text 
 ## 검증과 한계 / Verification & limitations
 
 42개 Python 파일 구문 검사 통과; Notebook 2개에 저장 출력 없음. 최종 대회 점수의 독립 재현 및 모든 실험 재실행은 미검증.
+
+## 기여와 AI 활용 / Contribution
+
+개인 참가 프로젝트입니다. 대회 중 개발에 AI 코딩 도구 Codex를 사용했습니다. 대회가 끝난 뒤 저장소 문서 정리에는 Claude를 사용했습니다.
+
+Individual entry. Codex, an AI coding tool, was used during development. Claude was used for repository documentation after the competition.
 
 ## 공개 원칙 / Data & licensing
 
