@@ -6,12 +6,14 @@ Multimodal question answering and bias analysis using local VLM inference, text 
 
 [DACON 대회](https://dacon.io/competitions/official/236722/overview/) · [데이터](https://dacon.io/competitions/official/236722/data) · [평가 기준](https://dacon.io/competitions/official/236722/overview/evaluation) · [공식 리더보드](https://dacon.io/competitions/official/236722/leaderboard) · [DACON 프로필 (리하르)](https://dacon.io/myprofile/538894/competition) · [포트폴리오](https://jun5007.github.io/ko/) · [GitHub 프로필](https://github.com/jun5007)
 
+> **검증 회고 / Validation retrospective:** 평가 문항과 겹치는 외부 자료의 정답 활용 및 문항별 수정이 기록되어 있습니다. 순위와 점수는 과거 기록 보존용이며, 모델 성능·수상·규정 적합성을 증명하지 않습니다. 운영기관의 별도 판정 여부는 확인하지 않았습니다. / Historical scores are retained for transparency, not as evidence of model performance, an award, or compliance. No organizer determination has been verified.
+
 ## 30초 요약 / At a glance
 
 | 항목 | 내용 |
 |---|---|
-| 공식 순위 | **33/263 (상위 12.5%)** |
-| Public | 2위 · 1.00000 ([점수의 출처와 한계](#public-10의-출처와-한계--where-the-public-10-came-from)) |
+| 기록된 최종 순위 (성과로 제시하지 않음) | 33/263 |
+| 기록된 Public (검증 회고) | 2위 · 1.00000 ([점수의 출처와 한계](#public-10의-출처와-한계--where-the-public-10-came-from)) |
 | 최종 점수 | 0.85952 |
 | 제출 기록 | 65회 |
 | 평가 기준 | Balanced Accuracy. Public 약 60%, Private 약 40% ([공식 설명](https://dacon.io/competitions/official/236722/overview/evaluation)) |
