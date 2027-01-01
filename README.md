@@ -1,3 +1,5 @@
+**한국어 / Original** · [English overview](README_EN.md)
+
 # 2026 SKKU Multimodal AI Bias Challenge
 
 **2026 성균관대학교 멀티모달 AI Bias 챌린지** · 개인 참가 · 코드 아카이브
